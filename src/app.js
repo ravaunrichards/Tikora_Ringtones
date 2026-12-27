@@ -1,5 +1,5 @@
 import {filterRingtones,getRingtone} from './catalog.js';
-import {previewRingtone,stopRingtone} from './player.js';
+import {previewRingtone,stopRingtone,setPreviewVolume} from './player.js';
 import {readPreferences,savePreferences} from './preferences.js';
 const $=selector=>document.querySelector(selector);
 const list=$('#ringtone-list'),search=$('#search'),favoritesButton=$('#favorites-toggle'),volume=$('#volume'),volumeValue=$('#volume-value'),empty=$('#empty-state');
@@ -24,4 +24,4 @@ async function togglePlayback(id){
  try{await previewRingtone(getRingtone(id),{volume:preferences.volume});window.setTimeout(()=>{if(token===playToken&&playingId===id){playingId=null;render()}},getRingtone(id).durationSeconds*1000+100)}
  catch(error){if(token===playToken){playingId=null;render();window.alert(error.message)}}
 }
-search.addEventListener('input',render);favoritesButton.addEventListener('click',()=>{favoritesOnly=!favoritesOnly;render()});volume.addEventListener('input',()=>{preferences=savePreferences({...preferences,volume:Number(volume.value)});volumeValue.value=Math.round(preferences.volume*100)+'%'});window.addEventListener('pagehide',stopRingtone);render();
+search.addEventListener('input',render);favoritesButton.addEventListener('click',()=>{favoritesOnly=!favoritesOnly;render()});volume.addEventListener('input',()=>{preferences=savePreferences({...preferences,volume:Number(volume.value)});setPreviewVolume(preferences.volume);volumeValue.value=Math.round(preferences.volume*100)+'%'});window.addEventListener('pagehide',stopRingtone);render();
