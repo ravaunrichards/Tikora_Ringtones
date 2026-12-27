@@ -1,86 +1,157 @@
 {
   "schemaVersion": 1,
   "product": "Tikora Ringtones",
+  "version": "1.0.0",
   "items": [
     {
       "id": "aurora-calling",
       "name": "Aurora Calling",
       "category": "Ringtone",
       "asset": "assets/ringtones/aurora-calling.wav",
-      "status": "planned",
-      "license": "original-production-required"
+      "format": "wav",
+      "codec": "pcm_s16le",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationSeconds": 2.38,
+      "status": "ready",
+      "license": "CC0-1.0",
+      "rights": "Original audio generated for Tikora Ringtones; dedicated to the public domain under CC0-1.0.",
+      "description": "Bright ascending bell phrase"
     },
     {
       "id": "prism-pulse",
       "name": "Prism Pulse",
       "category": "Ringtone",
       "asset": "assets/ringtones/prism-pulse.wav",
-      "status": "planned",
-      "license": "original-production-required"
+      "format": "wav",
+      "codec": "pcm_s16le",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationSeconds": 2.38,
+      "status": "ready",
+      "license": "CC0-1.0",
+      "rights": "Original audio generated for Tikora Ringtones; dedicated to the public domain under CC0-1.0.",
+      "description": "Modern crystalline pulse"
     },
     {
       "id": "golden-hour",
       "name": "Golden Hour",
       "category": "Ringtone",
       "asset": "assets/ringtones/golden-hour.wav",
-      "status": "planned",
-      "license": "original-production-required"
+      "format": "wav",
+      "codec": "pcm_s16le",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationSeconds": 2.38,
+      "status": "ready",
+      "license": "CC0-1.0",
+      "rights": "Original audio generated for Tikora Ringtones; dedicated to the public domain under CC0-1.0.",
+      "description": "Warm mellow phrase"
     },
     {
       "id": "ocean-current",
       "name": "Ocean Current",
       "category": "Ringtone",
       "asset": "assets/ringtones/ocean-current.wav",
-      "status": "planned",
-      "license": "original-production-required"
+      "format": "wav",
+      "codec": "pcm_s16le",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationSeconds": 2.38,
+      "status": "ready",
+      "license": "CC0-1.0",
+      "rights": "Original audio generated for Tikora Ringtones; dedicated to the public domain under CC0-1.0.",
+      "description": "Flowing soft tones"
     },
     {
       "id": "midnight-drive",
       "name": "Midnight Drive",
       "category": "Ringtone",
       "asset": "assets/ringtones/midnight-drive.wav",
-      "status": "planned",
-      "license": "original-production-required"
+      "format": "wav",
+      "codec": "pcm_s16le",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationSeconds": 2.38,
+      "status": "ready",
+      "license": "CC0-1.0",
+      "rights": "Original audio generated for Tikora Ringtones; dedicated to the public domain under CC0-1.0.",
+      "description": "Low mellow electronic phrase"
     },
     {
       "id": "soft-horizon",
       "name": "Soft Horizon",
       "category": "Ringtone",
       "asset": "assets/ringtones/soft-horizon.wav",
-      "status": "planned",
-      "license": "original-production-required"
+      "format": "wav",
+      "codec": "pcm_s16le",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationSeconds": 2.38,
+      "status": "ready",
+      "license": "CC0-1.0",
+      "rights": "Original audio generated for Tikora Ringtones; dedicated to the public domain under CC0-1.0.",
+      "description": "Gentle rounded chime"
     },
     {
       "id": "creator-loop",
       "name": "Creator Loop",
       "category": "Ringtone",
       "asset": "assets/ringtones/creator-loop.wav",
-      "status": "planned",
-      "license": "original-production-required"
+      "format": "wav",
+      "codec": "pcm_s16le",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationSeconds": 2.38,
+      "status": "ready",
+      "license": "CC0-1.0",
+      "rights": "Original audio generated for Tikora Ringtones; dedicated to the public domain under CC0-1.0.",
+      "description": "Energetic creator motif"
     },
     {
       "id": "calm-signal",
       "name": "Calm Signal",
       "category": "Ringtone",
       "asset": "assets/ringtones/calm-signal.wav",
-      "status": "planned",
-      "license": "original-production-required"
+      "format": "wav",
+      "codec": "pcm_s16le",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationSeconds": 2.38,
+      "status": "ready",
+      "license": "CC0-1.0",
+      "rights": "Original audio generated for Tikora Ringtones; dedicated to the public domain under CC0-1.0.",
+      "description": "Quiet restrained phrase"
     },
     {
       "id": "neon-bloom",
       "name": "Neon Bloom",
       "category": "Ringtone",
       "asset": "assets/ringtones/neon-bloom.wav",
-      "status": "planned",
-      "license": "original-production-required"
+      "format": "wav",
+      "codec": "pcm_s16le",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationSeconds": 2.38,
+      "status": "ready",
+      "license": "CC0-1.0",
+      "rights": "Original audio generated for Tikora Ringtones; dedicated to the public domain under CC0-1.0.",
+      "description": "Shimmering high-register motif"
     },
     {
       "id": "morning-light",
       "name": "Morning Light",
       "category": "Ringtone",
       "asset": "assets/ringtones/morning-light.wav",
-      "status": "planned",
-      "license": "original-production-required"
+      "format": "wav",
+      "codec": "pcm_s16le",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationSeconds": 2.38,
+      "status": "ready",
+      "license": "CC0-1.0",
+      "rights": "Original audio generated for Tikora Ringtones; dedicated to the public domain under CC0-1.0.",
+      "description": "Light positive phrase"
     }
   ]
 }

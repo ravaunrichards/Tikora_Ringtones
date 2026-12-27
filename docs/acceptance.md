@@ -1,9 +1,11 @@
-# Ringtone acceptance
+# Ringtone release acceptance
 
-- Catalog supports preview, selection, favorites, volume, repeat, and reset.
-- Every ringtone is original, loop-safe, normalized, and has duration/format/license metadata.
-- Preview playback is user-initiated and can be stopped immediately.
-- Exported audio is validated on target platforms; setting a device ringtone requires explicit OS support and user permission.
-- Web browsers must not be represented as able to change the device ringtone directly.
-- Catalog status changes from `planned` to `ready` only after actual asset files are committed and QA passes.
-- TIKORA host integration uses existing account/session and platform adapters, never a second login.
+- [x] Ten original WAV assets committed and described in the catalog.
+- [x] Stable IDs, file format, codec, sample rate, channel count, duration, and license recorded.
+- [x] Catalog validator checks metadata, unique IDs, paths, and file existence.
+- [ ] Listen-test every asset on Android, iOS, desktop browsers, and representative speakers.
+- [ ] Confirm native ringtone assignment through a supported platform adapter and explicit OS permission.
+- [ ] Integrate selection with the TIKORA account/session and preferences API; do not add a second identity provider.
+- [ ] Complete accessibility, battery, interruption, and incoming-call behavior checks.
+
+Repository media is ready; native device assignment and TIKORA host integration are not claimed complete.

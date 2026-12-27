@@ -1,21 +1,36 @@
 # Tikora Ringtones
 
-A dedicated TIKORA tikora ringtones library and delivery package.
+Original ringtone library for TIKORA. This repository owns the ringtone catalog, source audio assets, preview and preference modules, and release validation.
 
-## Scope
-- Curated, searchable catalog with category filters and favorites.
-- Preview, select, reset, and per-user preferences through the existing TIKORA account.
-- Accessible controls, reduced-motion compatibility, and safe fallbacks.
-- Platform-aware asset delivery; no new identity provider or separate sign-in.
+## Included audio
 
-## Current status
-Repository foundation and catalog are initialized. Audio/image media marked `planned` are not yet produced or cleared for release. Do not represent placeholders as playable assets. Complete production, licensing, device testing, host integration, and release gates before production rollout.
+Ten original WAV ringtones are committed under `assets/ringtones/`. Each file is mono PCM 16-bit at 22,050 Hz. The catalog records duration, format, sample rate, license, and release status.
 
-## Structure
-- `catalog/catalog.json`: stable catalog IDs and metadata.
-- `assets/`: media organized by type.
-- `scripts/validate-catalog.mjs`: catalog integrity checks.
-- `docs/acceptance.md`: release acceptance requirements.
+All included melodies were generated specifically for this repository and are dedicated under **CC0 1.0 Universal**. See [LICENSE](LICENSE).
 
-## Run validation
-`npm run validate`
+## Repository layout
+
+- `assets/ringtones/` — released original WAV files.
+- `catalog/catalog.json` — stable IDs and asset metadata.
+- `src/catalog.js` — stable catalog lookup and filtering.
+- `src/player.js` — browser preview and stop controls.
+- `src/preferences.js` — selection, volume, repeat, vibration, and favorites.
+- `scripts/generate-original-audio.mjs` — reproducible WAV generator.
+- `scripts/validate-catalog.mjs` — asset and metadata validation.
+- `tests/` — automated tests.
+
+## Development
+
+Requires Node.js 22 or newer.
+
+```sh
+npm run validate
+npm test
+npm run quality
+```
+
+Regenerate the original source audio with `npm run generate:audio`. Review generated files and rerun validation before committing them.
+
+## Playback and device assignment
+
+Preview is supported in browsers that expose the Web Audio API. A browser cannot silently change a phone's system ringtone. Actual device assignment requires a supported native/platform adapter and explicit operating-system permission and user action. TIKORA integration must reuse the existing TIKORA identity and session; this repository does not create a separate login.
